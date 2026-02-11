@@ -1,0 +1,66 @@
+/* 1. RESET & FULL SCREEN BASE */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; /* Prevents double scrollbars */
+  background-color: #0a0f1e; /* Deep dark slate for premium look */
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  color: #ffffff;
+}
+
+/* 2. LIQUID GLOW EFFECTS */
+/* This replaces the solid squares with soft, organic radial glows */
+.liquid-bg {
+  position: absolute;
+  z-index: 0; /* Behind everything */
+  filter: blur(100px); /* Massive blur creates the glow */
+  border-radius: 50%;
+  opacity: 0.45;
+  pointer-events: none;
+  animation: float-liquid 15s infinite alternate ease-in-out;
+  will-change: transform;
+}
+
+@keyframes float-liquid {
+  0% { 
+    transform: translate(0, 0) scale(1); 
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; 
+  }
+  50% { 
+    transform: translate(5vw, 5vh) scale(1.1); 
+    border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; 
+  }
+  100% { 
+    transform: translate(-2vw, 10vh) scale(1); 
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; 
+  }
+}
+
+/* 3. DASHBOARD SPECIFIC LAYOUT */
+.full-dashboard {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  z-index: 10;
+}
+
+.main-content {
+  flex: 1;
+  height: 100vh;
+  overflow-y: auto;
+  padding: 40px 60px;
+  background: rgba(255, 255, 255, 0.02); /* Very subtle glass overlay */
+  backdrop-filter: blur(10px);
+}
+
+/* 4. UTILITIES */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(25px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
