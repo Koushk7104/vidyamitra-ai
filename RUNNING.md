@@ -76,7 +76,7 @@ VITE v8.0.0-beta.13  ready in 4129 ms
 
 **File**: `backend/.env`
 ```
-GEMINI_API_KEY="AIzaSyAoA_g1_69YnqVmtvnGOwi0DhCKn6bPWR8"
+GEMINI_API_KEY="your_gemini_api_key_here"
 ```
 
 **File**: `backend/app/main.py`

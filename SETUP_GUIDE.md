@@ -183,7 +183,7 @@ frontend/
 
 ### Backend (.env)
 ```
-GEMINI_API_KEY="AIzaSyAoA_g1_69YnqVmtvnGOwi0DhCKn6bPWR8"
+GEMINI_API_KEY="your_gemini_api_key_here"
 ```
 
 ### Frontend (firebase.js)
